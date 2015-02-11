@@ -1,6 +1,6 @@
 Pdf Twin Tester Summary & Tutorial
 
-This tool compares two PDF Files. It comes in two version:
+This tool compares two PDF Files. It comes in two versions:
 
 Version 1: The user is asked to choose 3 things:
 * the folder, where the output-xml and xslt Sheet will be stored
