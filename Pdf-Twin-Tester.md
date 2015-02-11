@@ -1,6 +1,6 @@
 Pdf Twin Tester Summary & Tutorial
 
-This tool compares two PDF Files. It comes in two versions:
+This tool compares two PDF Files. It comes in three versions:
 
 Version 1: The user is asked to choose 3 things:
 * the folder, where the output-xml and xslt Sheet will be stored
@@ -9,6 +9,8 @@ Version 1: The user is asked to choose 3 things:
 
 Version 2: The user is asked to choose one folder:
 The program will put the output-xml and xslt Sheet in the chosen folder. Furthermore, it will compare each PDF file with each other which has the same title. If there is no title in the XMP metadata, or the PDF file does not find a "partner" with the same title, it will be ignored. All other non-PDF-files and somehow broken or encrypted PDF files are ignored, too.
+
+Version 3: Is almost the same, but without calculating the Leveshtein Distance for the whole PDF, as this is very time-consuming and might not be handy while examining large folders.
 
 The tool does the following under the hood:
 All the lines of both PDF are extracted. Afterwards, the tool compares the lines one-by-one: 
